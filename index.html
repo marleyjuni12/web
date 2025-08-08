@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Visionary | Creative Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header id="header">
+    <div class="logo">Marley Junior</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h1 class="fade-in">Hi, I'm Marley 👋</h1>
+    <img src="ogo.jpg" alt="">
+    <p class="fade-in delay-1">A creative web designer & developer</p>
+    <a href="#projects" class="btn fade-in delay-2">Explore My Work</a>
+  </section>
+
+  <section class="projects" id="projects">
+    <h2>My Projects</h2>
+    <div class="project-grid">
+      <div class="project-card reveal">
+        <h3>Instagram Clone</h3>
+        <p>HTML/CSS/JS clone with animations.</p>
+      </div>
+      <div class="project-card reveal">
+        <h3>YouTube Shorts UI</h3>
+        <p>Fully responsive Shorts section layout.</p>
+      </div>
+      <div class="project-card reveal">
+        <h3>WhatsApp Web</h3>
+        <p>A modern chat UI clone using only front-end.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <form id="contact-form">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <p class="form-status" id="form-status"></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Visionary. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
